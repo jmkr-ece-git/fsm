@@ -1,0 +1,7 @@
+meta:
+  flow: VHDLClassic
+
+DESIGN_NAME: fsm_assignment
+VHDL_FILES: dir::fsm_assignment.vhd
+CLOCK_PORT: clk
+CLOCK_PERIOD: 20 # 20ns = 50MHz
